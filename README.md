@@ -4,7 +4,7 @@ This is a small practice repository for learning the Git and GitHub pull request
 
 ## What is this?
 
-This repo exsits so you can try out cloning, branching, commiting, and opening a pull request without any risk.
+This repo exists so you can try out cloning, branching, committing, and opening a pull request without any risk.
 
 ## How to contribute
 
